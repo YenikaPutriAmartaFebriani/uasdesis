@@ -144,7 +144,7 @@ export default function Home() {
                 variant="product"
                 title="Lampu Hias Anyaman"
                 content="Lampu meja dengan anyaman bambu alami, memberikan suasana hangat dan artistik."
-                imageUrl="https://i.ibb.co.com/wGbQfP9/p1.jpg"
+                imageUrl="/p1.jpg"
                 badgeText="Baru"
                 price="Rp 350.000"
               />
@@ -152,7 +152,7 @@ export default function Home() {
                 variant="product"
                 title="Kursi Rotan Klasik"
                 content="Kursi santai dari rotan pilihan dengan desain ergonomis dan tahan lama."
-                imageUrl="https://i.ibb.co.com/wrJjTRRj/p2.jpg"
+                imageUrl="/p2.jpg"
                 badgeText="Terlaris"
                 price="Rp 1.250.000"
               />
@@ -160,14 +160,14 @@ export default function Home() {
                 variant="product"
                 title="Meja Kayu Jati"
                 content="Meja samping dari kayu jati solid dengan finishing natural yang elegan."
-                imageUrl="https://i.ibb.co.com/SXVjwT82/p3.jpg"
+                imageUrl="/p3.jpg"
                 price="Rp 850.000"
               />
               <Card
                 variant="product"
                 title="Vas Keramik Lukis"
                 content="Vas bunga keramik dengan lukisan tangan motif batik yang indah."
-                imageUrl="https://i.ibb.co.com/23Yb7MhW/p4.jpg"
+                imageUrl="/p4.jpg"
                 badgeText="Promo"
                 price="Rp 275.000"
               />
@@ -175,14 +175,14 @@ export default function Home() {
                 variant="product"
                 title="Hiasan Dinding Ukir"
                 content="Ukiran kayu detail untuk dekorasi dinding yang memberikan kesan mewah."
-                imageUrl="https://i.ibb.co.com/93yzV325/p5.jpg"
+                imageUrl="/p5.jpg"
                 price="Rp 450.000"
               />
               <Card
                 variant="product"
                 title="Jam Kayu Unik"
                 content="Jam dinding dari potongan kayu alami dengan desain minimalis."
-                imageUrl="https://i.ibb.co.com/Tqb5FhD5/p6.jpg"
+                imageUrl="/p6.jpg"
                 price="Rp 185.000"
               />
             </div>
